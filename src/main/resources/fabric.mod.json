@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "l1ghts-client",
+	"version": "${version}",
+	"name": "L1ghts Client",
+	"description": "HugoSMP Market Intelligence: Auction-House-Analyse, Crafting-Meta-Finder, Investment-Analyzer und L1ghts AI. Rein passiv, fuehrt keine Transaktionen aus.",
+	"authors": ["L1ghts"],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.l1ghts.client.L1ghtsClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,735 @@
+[
+{
+"out": "minecraft:iron_block",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_ingot",
+"n": 9,
+"in": {
+"minecraft:iron_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:gold_block",
+"n": 1,
+"in": {
+"minecraft:gold_ingot": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:gold_ingot",
+"n": 9,
+"in": {
+"minecraft:gold_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:diamond_block",
+"n": 1,
+"in": {
+"minecraft:diamond": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:diamond",
+"n": 9,
+"in": {
+"minecraft:diamond_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:emerald_block",
+"n": 1,
+"in": {
+"minecraft:emerald": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:emerald",
+"n": 9,
+"in": {
+"minecraft:emerald_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:lapis_block",
+"n": 1,
+"in": {
+"minecraft:lapis_lazuli": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:lapis_lazuli",
+"n": 9,
+"in": {
+"minecraft:lapis_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:redstone_block",
+"n": 1,
+"in": {
+"minecraft:redstone": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:redstone",
+"n": 9,
+"in": {
+"minecraft:redstone_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:coal_block",
+"n": 1,
+"in": {
+"minecraft:coal": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:coal",
+"n": 9,
+"in": {
+"minecraft:coal_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:copper_block",
+"n": 1,
+"in": {
+"minecraft:copper_ingot": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:copper_ingot",
+"n": 9,
+"in": {
+"minecraft:copper_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:netherite_block",
+"n": 1,
+"in": {
+"minecraft:netherite_ingot": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:netherite_ingot",
+"n": 9,
+"in": {
+"minecraft:netherite_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:slime_block",
+"n": 1,
+"in": {
+"minecraft:slime_ball": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:slime_ball",
+"n": 9,
+"in": {
+"minecraft:slime_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:hay_block",
+"n": 1,
+"in": {
+"minecraft:wheat": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:wheat",
+"n": 9,
+"in": {
+"minecraft:hay_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:bone_block",
+"n": 1,
+"in": {
+"minecraft:bone_meal": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:bone_meal",
+"n": 9,
+"in": {
+"minecraft:bone_block": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_ingot",
+"n": 1,
+"in": {
+"minecraft:iron_nugget": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_nugget",
+"n": 9,
+"in": {
+"minecraft:iron_ingot": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:gold_ingot",
+"n": 1,
+"in": {
+"minecraft:gold_nugget": 9
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:gold_nugget",
+"n": 9,
+"in": {
+"minecraft:gold_ingot": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:quartz_block",
+"n": 1,
+"in": {
+"minecraft:quartz": 4
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:glowstone",
+"n": 1,
+"in": {
+"minecraft:glowstone_dust": 4
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:magma_block",
+"n": 1,
+"in": {
+"minecraft:magma_cream": 4
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:bone_meal",
+"n": 3,
+"in": {
+"minecraft:bone": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:sugar",
+"n": 1,
+"in": {
+"minecraft:sugar_cane": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:paper",
+"n": 3,
+"in": {
+"minecraft:sugar_cane": 3
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:book",
+"n": 1,
+"in": {
+"minecraft:paper": 3,
+"minecraft:leather": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:netherite_ingot",
+"n": 1,
+"in": {
+"minecraft:netherite_scrap": 4,
+"minecraft:gold_ingot": 4
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:tnt",
+"n": 1,
+"in": {
+"minecraft:gunpowder": 5,
+"minecraft:sand": 4
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:stick",
+"n": 4,
+"in": {
+"minecraft:oak_planks": 2
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:chest",
+"n": 1,
+"in": {
+"minecraft:oak_planks": 8
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:furnace",
+"n": 1,
+"in": {
+"minecraft:cobblestone": 8
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:piston",
+"n": 1,
+"in": {
+"minecraft:oak_planks": 3,
+"minecraft:cobblestone": 4,
+"minecraft:iron_ingot": 1,
+"minecraft:redstone": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:sticky_piston",
+"n": 1,
+"in": {
+"minecraft:piston": 1,
+"minecraft:slime_ball": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:observer",
+"n": 1,
+"in": {
+"minecraft:cobblestone": 6,
+"minecraft:redstone": 2,
+"minecraft:quartz": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:hopper",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 5,
+"minecraft:chest": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:dropper",
+"n": 1,
+"in": {
+"minecraft:cobblestone": 7,
+"minecraft:redstone": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:rail",
+"n": 16,
+"in": {
+"minecraft:iron_ingot": 6,
+"minecraft:stick": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:powered_rail",
+"n": 6,
+"in": {
+"minecraft:gold_ingot": 6,
+"minecraft:stick": 1,
+"minecraft:redstone": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:stone_pressure_plate",
+"n": 1,
+"in": {
+"minecraft:stone": 2
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:detector_rail",
+"n": 6,
+"in": {
+"minecraft:iron_ingot": 6,
+"minecraft:stone_pressure_plate": 1,
+"minecraft:redstone": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:minecart",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 5
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:tnt_minecart",
+"n": 1,
+"in": {
+"minecraft:tnt": 1,
+"minecraft:minecart": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:beacon",
+"n": 1,
+"in": {
+"minecraft:glass": 5,
+"minecraft:obsidian": 3,
+"minecraft:nether_star": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:enchanting_table",
+"n": 1,
+"in": {
+"minecraft:obsidian": 4,
+"minecraft:diamond": 2,
+"minecraft:book": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:bookshelf",
+"n": 1,
+"in": {
+"minecraft:oak_planks": 6,
+"minecraft:book": 3
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:anvil",
+"n": 1,
+"in": {
+"minecraft:iron_block": 3,
+"minecraft:iron_ingot": 4
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:blaze_powder",
+"n": 2,
+"in": {
+"minecraft:blaze_rod": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:ender_eye",
+"n": 1,
+"in": {
+"minecraft:ender_pearl": 1,
+"minecraft:blaze_powder": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:ender_chest",
+"n": 1,
+"in": {
+"minecraft:obsidian": 8,
+"minecraft:ender_eye": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:end_crystal",
+"n": 1,
+"in": {
+"minecraft:glass": 7,
+"minecraft:ender_eye": 1,
+"minecraft:ghast_tear": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:golden_apple",
+"n": 1,
+"in": {
+"minecraft:gold_ingot": 8,
+"minecraft:apple": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:golden_carrot",
+"n": 1,
+"in": {
+"minecraft:gold_nugget": 8,
+"minecraft:carrot": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:firework_rocket",
+"n": 3,
+"in": {
+"minecraft:paper": 1,
+"minecraft:gunpowder": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:sea_lantern",
+"n": 1,
+"in": {
+"minecraft:prismarine_shard": 4,
+"minecraft:prismarine_crystals": 5
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:shulker_box",
+"n": 1,
+"in": {
+"minecraft:shulker_shell": 2,
+"minecraft:chest": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:lightning_rod",
+"n": 1,
+"in": {
+"minecraft:copper_ingot": 3
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:spyglass",
+"n": 1,
+"in": {
+"minecraft:copper_ingot": 2,
+"minecraft:amethyst_shard": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:respawn_anchor",
+"n": 1,
+"in": {
+"minecraft:crying_obsidian": 6,
+"minecraft:glowstone": 3
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:conduit",
+"n": 1,
+"in": {
+"minecraft:nautilus_shell": 8,
+"minecraft:heart_of_the_sea": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:diamond_pickaxe",
+"n": 1,
+"in": {
+"minecraft:diamond": 3,
+"minecraft:stick": 2
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:diamond_axe",
+"n": 1,
+"in": {
+"minecraft:diamond": 3,
+"minecraft:stick": 2
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:diamond_shovel",
+"n": 1,
+"in": {
+"minecraft:diamond": 1,
+"minecraft:stick": 2
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:diamond_sword",
+"n": 1,
+"in": {
+"minecraft:diamond": 2,
+"minecraft:stick": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:diamond_hoe",
+"n": 1,
+"in": {
+"minecraft:diamond": 2,
+"minecraft:stick": 2
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:diamond_helmet",
+"n": 1,
+"in": {
+"minecraft:diamond": 5
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:diamond_chestplate",
+"n": 1,
+"in": {
+"minecraft:diamond": 8
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:diamond_leggings",
+"n": 1,
+"in": {
+"minecraft:diamond": 7
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:diamond_boots",
+"n": 1,
+"in": {
+"minecraft:diamond": 4
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_pickaxe",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 3,
+"minecraft:stick": 2
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_axe",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 3,
+"minecraft:stick": 2
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_shovel",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 1,
+"minecraft:stick": 2
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_sword",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 2,
+"minecraft:stick": 1
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_hoe",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 2,
+"minecraft:stick": 2
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_helmet",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 5
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_chestplate",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 8
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_leggings",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 7
+},
+"station": "crafting"
+},
+{
+"out": "minecraft:iron_boots",
+"n": 1,
+"in": {
+"minecraft:iron_ingot": 4
+},
+"station": "crafting"
+}
+]
