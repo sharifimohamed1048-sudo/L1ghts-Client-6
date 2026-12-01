@@ -50,17 +50,13 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 java {
-	withSourcesJar()
-	sourceCompatibility = JavaVersion.VERSION_25
-	targetCompatibility = JavaVersion.VERSION_25
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
 }
 
 jar {
-    inputs.property "archivesName", modArchiveName
-
     from("LICENSE") {
-        rename { fileName ->
-            "${fileName}_${modArchiveName}"
-        }
+        rename("LICENSE", "LICENSE_${project.base.archivesName.get()}")
     }
 }
